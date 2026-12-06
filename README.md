@@ -15,3 +15,7 @@ Tein tehtävät: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
 ## [Moduuli 4](https://users.metropolia.fi/~timise/js_harjoitukset/mod04)
 
 Tein tehtävät: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+
+## [Moduuli 5](https://users.metropolia.fi/~timise/js_harjoitukset/mod05)
+
+Tein tehtävät: 1, 2, 3, 4, 5, 6
